@@ -124,5 +124,5 @@ El notebook descarga el dataset desde TidyTuesday, así que no necesita archivos
 
 **Gabriel Gudiño**. Proyecto Final Integrador de *Introducción al Análisis de Datos*, Tecnicatura Universitaria en Programación, UTN Facultad Regional San Francisco (diciembre 2026).
 
-📫 [LinkedIn](https://www.linkedin.com/in/gabriel-gudi%C3%B1o-539319254/)
+📫 [LinkedIn](https://www.linkedin.com/in/gabriel-gudino/)
 
